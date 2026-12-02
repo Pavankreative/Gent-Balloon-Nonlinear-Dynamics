@@ -1,0 +1,6 @@
+# Runtime dependencies inferred from the recovered scripts.
+# Not an exact historical environment lockfile.
+numpy
+scipy>=1.12
+sympy
+matplotlib

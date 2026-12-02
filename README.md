@@ -14,7 +14,7 @@
 
 [Model](#model-and-baseline-parameters) · [Reproduction](#reproduce-the-calculations) · [Evidence index](#evidence-index) · [Limitations](#interpretation-and-limitations) · [Native models](comsol/models/README.md)
 
-> Archive status: four native COMSOL models and twelve numerical TXT exports are available on `main`. Three large transient MPH models, Python source files, datasets and visualization assets remain pending. Both Word documents are intentionally excluded.
+> Archive status: all seven principal native COMSOL models, twelve numerical TXT exports, and the three principal Python scripts are available on `main`. Archived Python datasets, console logs, figures, visualization assets and checksums remain pending. Both Word documents are intentionally excluded.
 
 ## Research at a glance
 
@@ -39,9 +39,9 @@ Computational reproducibility materials for a study of frequency-dependent homoc
 | --- | --- |
 | `baseline/` | Original constant-mass membrane analysis script, archived console output, load/frequency sweep CSV, and direct transport CSV. |
 | `nonlinear_dynamics/` | WS-02–07 script, archived console output, 70-case structural survey, direct splitting results, two trajectory-map NPZ archives, and Figures 1–4. |
-| `continuum/` | Planned location for the independent finite-thickness/near-incompressible radial audit, archived console output and Figure 5. When running the audit, copy the required inputs from `comsol/exports/` to the audit working directory as needed. |
+| `continuum/` | Independent finite-thickness/near-incompressible radial audit script; archived console output and Figure 5 pending. The script reads the COMSOL exports from `comsol/exports/` or its own directory in standalone mode. |
 | [`comsol/exports/`](comsol/exports/) | Numerical TXT exports from the equilibrium, eigenfrequency and transient studies. |
-| [`comsol/models/`](comsol/models/) | Native COMSOL `.mph` files; four uploaded, three large transient models pending. |
+| [`comsol/models/`](comsol/models/) | All seven principal native COMSOL `.mph` files. |
 | `SHA256SUMS.txt` | SHA-256 checksums for the packaged research files and documentation, excluding the checksum file itself. |
 
 ## Model and baseline parameters
@@ -57,7 +57,7 @@ Baseline: `Jm=30`, `P=1.2`, `Vdc=0.1`, `zeta=0.05`. The continuum transient uses
 
 ## Reproduce the calculations
 
-The archived scripts are preserved byte-for-byte; only the original upload filenames `upgrade_all(1).py` and `run_output(1).txt` have been normalized. No scientific computations were rerun during repository assembly. The archived results are kept separate from newly generated output. Python 3 with NumPy, SciPy, SymPy and Matplotlib is required; the WS-02–07 log records NumPy 2.3.5. Exact versions for all dependencies were not recorded in the available archive, so `requirements.txt` is a dependency specification rather than a historical environment lockfile.
+The baseline and nonlinear dynamics scripts retain the recovered source text, with possible line-ending normalization. The continuum script has only a documentation and input-path adjustment to support the repository directory structure, with a standalone same-directory fallback. No scientific expressions or solver settings were changed. The original upload filename `upgrade_all(1).py` is normalized to `upgrade_all.py`. No scientific computations were rerun during repository assembly. The archived results are kept separate from newly generated output. Python 3 with NumPy, SciPy, SymPy and Matplotlib is required; the WS-02–07 log records NumPy 2.3.5. Exact versions for all dependencies were not recorded in the available archive, so `requirements.txt` is a dependency specification rather than a historical environment lockfile.
 
 From the repository root (PowerShell on Windows):
 
@@ -67,10 +67,11 @@ python -m venv .venv
 .\.venv\Scripts\python.exe baseline/upgrade_all.py --out rerun/baseline --grid 16 --periods 12
 .\.venv\Scripts\python.exe nonlinear_dynamics/ws_upgrade_verify.py --out rerun/nonlinear_dynamics --grid 32 --cycles 96
 Copy-Item -Recurse continuum rerun/continuum
+Copy-Item comsol/exports/*.txt rerun/continuum/
 .\.venv\Scripts\python.exe rerun/continuum/finite_thickness_audit.py
 ```
 
-The baseline command uses the script defaults; the archived baseline invocation is not independently recorded. The WS-02–07 command uses the parameters explicitly recorded in its console log. The continuum script writes its outputs next to itself, so it is run from a separate copy to avoid overwriting the archive. On Linux/macOS use `.venv/bin/python` and `cp -r continuum rerun/continuum` instead. These are reproduction instructions, not newly executed verification runs; the full trajectory and BVP calculations can be computationally demanding. Use fresh output directories for subsequent reruns.
+The baseline command uses the script defaults; the archived baseline invocation is not independently recorded. The WS-02–07 command uses the parameters explicitly recorded in its console log. The continuum script writes its outputs next to itself, so it is run from a separate copy to avoid overwriting the archive. On Linux/macOS use `.venv/bin/python` and `cp -r continuum rerun/continuum` followed by `cp comsol/exports/*.txt rerun/continuum/` instead. These are reproduction instructions, not newly executed verification runs; the full trajectory and BVP calculations can be computationally demanding. Use fresh output directories for subsequent reruns.
 
 ## Evidence index
 
