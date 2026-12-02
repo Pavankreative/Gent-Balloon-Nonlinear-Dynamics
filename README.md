@@ -14,7 +14,7 @@
 
 [Model](#model-and-baseline-parameters) · [Reproduction](#reproduce-the-calculations) · [Evidence index](#evidence-index) · [Limitations](#interpretation-and-limitations) · [Native models](comsol/models/README.md)
 
-> Archive status: upload in progress; some indexed assets may not yet be present. Native COMSOL models are reserved for author upload. Both Word documents are excluded.
+> Archive status: four native COMSOL models and twelve numerical TXT exports are available on `main`. Three large transient MPH models, Python source files, datasets and visualization assets remain pending. Both Word documents are intentionally excluded.
 
 ## Research at a glance
 
@@ -39,8 +39,9 @@ Computational reproducibility materials for a study of frequency-dependent homoc
 | --- | --- |
 | `baseline/` | Original constant-mass membrane analysis script, archived console output, load/frequency sweep CSV, and direct transport CSV. |
 | `nonlinear_dynamics/` | WS-02–07 script, archived console output, 70-case structural survey, direct splitting results, two trajectory-map NPZ archives, and Figures 1–4. |
-| `continuum/` | Independent finite-thickness/near-incompressible radial audit, archived console output, Figure 5, and original COMSOL text exports (24-, 96- and 384-element campaign). The audit script expects its input exports in this same directory. |
-| `comsol/models/` | Reserved for the author's native COMSOL `.mph` files; see the local README for the requested model inventory. |
+| `continuum/` | Planned location for the independent finite-thickness/near-incompressible radial audit, archived console output and Figure 5. When running the audit, copy the required inputs from `comsol/exports/` to the audit working directory as needed. |
+| [`comsol/exports/`](comsol/exports/) | Numerical TXT exports from the equilibrium, eigenfrequency and transient studies. |
+| [`comsol/models/`](comsol/models/) | Native COMSOL `.mph` files; four uploaded, three large transient models pending. |
 | `SHA256SUMS.txt` | SHA-256 checksums for the packaged research files and documentation, excluding the checksum file itself. |
 
 ## Model and baseline parameters
@@ -83,7 +84,7 @@ The baseline command uses the script defaults; the archived baseline invocation 
 | Leading-order lobe areas | `nonlinear_dynamics/ws_console_summary.txt`, `nonlinear_dynamics/ws_fig3.png` |
 | First-passage and finite-horizon capture labels | `nonlinear_dynamics/ws_maps_0.3.npz`, `nonlinear_dynamics/ws_maps_1.npz`, `nonlinear_dynamics/ws_fig4.png` |
 | Thickness, compressibility and continuum comparison | `continuum/finite_thickness_audit.py`, `continuum/finite_thickness_audit_summary.txt`, `continuum/ws_fig5_thickness_audit.png` |
-| COMSOL mesh/time-step sensitivity | Original TXT files in `continuum/`; see `continuum/README.md` |
+| COMSOL mesh/time-step sensitivity | TXT files in [`comsol/exports/`](comsol/exports/) |
 
 ### Interpretation and limitations
 
@@ -95,8 +96,8 @@ The baseline command uses the script defaults; the archived baseline invocation 
 
 ## Data format and provenance
 
-CSV files retain their original headers. The NPZ trajectory maps can be opened using `numpy.load(path, allow_pickle=False)`; arrays are named `times`, `labels`, `horizons`, `omega` and `vac`. First-passage times are measured in forcing cycles, with nonfinite values marking censored crossings. Labels are `-1` unresolved, `0` left and `1` right. Consult the generating script for initial-condition construction and label criteria. COMSOL TXT files use `%` header/comment lines; the remaining columns are whitespace-delimited numerical data. Original exports and archived results are unmodified.
+CSV files retain their original headers. The NPZ trajectory maps can be opened using `numpy.load(path, allow_pickle=False)`; arrays are named `times`, `labels`, `horizons`, `omega` and `vac`. First-passage times are measured in forcing cycles, with nonfinite values marking censored crossings. Labels are `-1` unresolved, `0` left and `1` right. Consult the generating script for initial-condition construction and label criteria. COMSOL TXT files use `%` header/comment lines; the remaining columns are whitespace-delimited numerical data. The uploaded TXT exports retain the numerical text and headers; line endings may be normalized during transfer.
 
 ## Citation and release
 
-For a reproducible citation, use the repository URL together with an immutable commit SHA or release tag (recommended `v1.0.0` after the native models are uploaded). Add the author's verified name, ORCID and citation metadata before publishing the final release. No DOI is claimed. No open-source license has been assigned on the author's behalf; the author should select a code/data license before inviting reuse. COMSOL is commercial software and a compatible licensed installation is needed to open and recompute native models.
+For a reproducible citation, use the repository URL together with an immutable commit SHA or release tag (create a new final release after all native models, scripts and datasets are uploaded; the existing `v1.0.0` predates this reorganization). Add the author's verified name, ORCID and citation metadata before publishing the final release. No DOI is claimed. No open-source license has been assigned on the author's behalf; the author should select a code/data license before inviting reuse. COMSOL is commercial software and a compatible licensed installation is needed to open and recompute native models.
