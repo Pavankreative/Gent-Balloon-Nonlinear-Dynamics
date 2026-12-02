@@ -14,7 +14,32 @@
 
 [Model](#model-and-baseline-parameters) · [Reproduction](#reproduce-the-calculations) · [Evidence index](#evidence-index) · [Limitations](#interpretation-and-limitations) · [Native models](comsol/models/README.md)
 
-> **Archive status: complete.** All 40 expected research files are deposited on the public `main` branch: seven native COMSOL models, twelve numerical TXT exports, three principal Python scripts, four CSV datasets, three computational logs, two NPZ trajectory archives, five original scientific PNG figures and four showcase assets. The recovered CSV/log files and scientific figures retain their archived identity. The manuscript and supplementary Word documents are intentionally excluded. Archive completeness does not imply that every computation has been independently rerun.
+> **Archive status:** the frozen baseline and WS-10–13 numerical extension are deposited on `main`. The original four new 1000-dpi publication figures await binary deposit; the source script, full console log and extracted numerical tables are available. Manuscript and supplementary Word documents are intentionally excluded. Archive completeness does not certify every numerical acceptance criterion.
+
+## Latest research | WS-10–13
+
+![WS-10–13 shell and thickness overview](assets/ws10_13_hero_3d.svg)
+
+*Data-driven overview of the five computed incompressible radial-shell cases. The shell is schematic; electrode separation is enlarged. The curves join sampled values, not additional simulations.*
+
+| New result | Archived outcome |
+| --- | --- |
+| Simple forcing-zero derivative | C′ₗ = −0.088461187767 (nonzero) |
+| Detuning unfolding | 9 finite-time tangencies; maximum relative discrepancy 6.957%, below 0.980% for abs(ξ) ≥ 2 |
+| Weak-damping scaling | Six local lower-branch tangencies; full-range exponent 0.469003 (fails target), weakest-three 0.484410 (within target) |
+| Mechanism isolation | Shifted symmetric Duffing with cubic coupling has forcing zeros but no reversal; matched asymmetric polynomial has both |
+| Finite-thickness continuation | Five cases, H/A = 0–0.04; cancellation persists and abs(Kₗ) decreases |
+| Thickness sensitivity | dΩ₀/dη ≈ −0.3297 at η = 0 |
+
+### New numerical motion gallery
+
+![Discrete detuning sweep](assets/ws10_detuning_motion.svg)
+
+![Finite-thickness shell sequence](assets/ws13_thickness_motion.svg)
+
+*Animations select only archived numerical samples (SVG animation support depends on the viewer; a static initial state is included). The original GIF gallery below remains unchanged.*
+
+[Full solver log](ws10_13/ws10_to_ws13_summary.txt) · [Verification source](ws10_13/ws10_to_ws13_verify.py) · [CSV results and reproduction notes](ws10_13/README.md)
 
 ## Research at a glance
 
@@ -45,6 +70,7 @@ Computational reproducibility materials for a study of frequency-dependent homoc
 
 | Directory | Contents |
 | --- | --- |
+| [`ws10_13/`](ws10_13/) | WS-10–13 source, original execution log, detuning/tangency/Floquet/thickness CSV tables and checksums. Original publication PNG upload pending. |
 | `baseline/` | Original constant-mass membrane analysis script, archived console output, load/frequency sweep CSV, and direct transport CSV. |
 | `nonlinear_dynamics/` | WS-02–07 script, archived console output, 70-case structural survey, direct splitting results, two trajectory-map NPZ archives, and original Figures 1–4. |
 | `continuum/` | Independent finite-thickness/near-incompressible radial audit script; archived console output and original Figure 5. The script reads the COMSOL exports from `comsol/exports/` or its own directory in standalone mode. |
@@ -81,7 +107,9 @@ Copy-Item comsol/exports/*.txt rerun/continuum/
 
 The baseline command uses the script defaults; the archived baseline invocation is not independently recorded. The WS-02–07 command uses the parameters explicitly recorded in its console log. The continuum script writes its outputs next to itself, so it is run from a separate copy to avoid overwriting the archive. On Linux/macOS use `.venv/bin/python` and `cp -r continuum rerun/continuum` followed by `cp comsol/exports/*.txt rerun/continuum/` instead. These are reproduction instructions, not newly executed verification runs; the full trajectory and BVP calculations can be computationally demanding. Use fresh output directories for subsequent reruns.
 
-To rebuild the showcase (requires Pillow): `python scripts/build_visuals.py`. No archived capture labels are recomputed.
+To reproduce the WS-10–13 calculations independently, run `python ws10_13/ws10_to_ws13_verify.py --out rerun/ws10_13`. See the [stage notes](ws10_13/README.md) for the continuation retry and unresolved branch. These commands can be computationally demanding. The original outputs were not recomputed for this deposit.
+
+To rebuild the original showcase (requires Pillow): `python scripts/build_visuals.py`. No archived capture labels are recomputed.
 
 ## Evidence index
 
@@ -95,9 +123,12 @@ To rebuild the showcase (requires Pillow): `python scripts/build_visuals.py`. No
 | Leading-order lobe areas | `nonlinear_dynamics/ws_console_summary.txt`, `nonlinear_dynamics/ws_fig3.png` |
 | First-passage and finite-horizon capture labels | `nonlinear_dynamics/ws_maps_0.3.npz`, `nonlinear_dynamics/ws_maps_1.npz`, `nonlinear_dynamics/ws_fig4.png` |
 | Thickness, compressibility and continuum comparison | `continuum/finite_thickness_audit.py`, `continuum/finite_thickness_audit_summary.txt`, `continuum/ws_fig5_thickness_audit.png` |
+| Detuning, direct tangencies, comparator proof and finite-thickness continuation | [`ws10_13/ws10_to_ws13_summary.txt`](ws10_13/ws10_to_ws13_summary.txt), [`ws10_13/`](ws10_13/) |
 | COMSOL mesh/time-step sensitivity | TXT files in [`comsol/exports/`](comsol/exports/) |
 
 ### Interpretation and limitations
+
+- WS-10–13 tangencies are finite-time BVP local branch solutions, not certified infinite-time or globally minimal thresholds. The sixth damping case has an unresolved competing phase branch. The all-six scaling fit misses the requested exponent interval; the weakest-three fit supports the asymptotic trend. The extrapolated ratio intercept is descriptive, not proof. The shell homoclinic continuation is an incompressible radial-model prediction, not independent COMSOL global-dynamics verification. The comparator study rules out a claim of Gent-exclusive cancellation or reversal across oscillator families.
 
 - The nominal frequency reversal (about 0.346607) and left forcing zero (about 2.693532) are numerical roots found in bounded search intervals. The second-order square-root damping scaling is a weak-perturbation result, not a validated finite-amplitude threshold at the baseline damping of 0.05. Failed and unresolved direct tests remain in the original records.
 - Lobe areas are leading-order integrals rather than exact full-map lobe areas. Capture labels are finite-horizon classifications at 12, 48 and 96 cycles; they do not prove asymptotic capture or fractality. The 4096 primary launches cover two frequencies, two starting wells and 32-by-32 phase/energy grids.
@@ -111,7 +142,7 @@ CSV files retain their original headers. The NPZ trajectory maps can be opened u
 
 ## Citation and release
 
-For reproducibility, cite the repository together with a specific commit SHA or a published release tag. The planned complete submission snapshot is `v1.1.0`; see the [Releases page](https://github.com/Pavankreative/Gent-Balloon-Nonlinear-Dynamics/releases) for its publication status. The earlier `v1.0.0` snapshot predates completion and should not be cited as the complete archive. Cite the associated paper when published. No DOI is claimed.
+For reproducibility, cite the repository together with a specific commit SHA or a published release tag. The published `v1.1.0` release preserves the pre-WS-10–13 baseline. Cite the specific newer commit on `main` when using the WS-10–13 extension; a new release should be made after the original publication PNGs are deposited. The earlier `v1.0.0` snapshot predates completion and should not be cited as the complete archive. Cite the associated paper when published. No DOI is claimed.
 
 ## Licensing
 
