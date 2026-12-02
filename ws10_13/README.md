@@ -10,4 +10,15 @@ From the repository root, install `requirements.txt`, then run `python ws10_13/w
 
 The BVP uses finite-time Dirichlet endpoint matching, not an infinite-time manifold certification. The all-six scaling exponent is 0.46900252 (outside 0.48–0.52); the weakest-three exponent is 0.48440977. The ratio intercept 0.99773715 is a descriptive extrapolation. The shell continuation is an incompressible radial prediction, not independent FEM verification. Cubic coupling produces forcing cancellation in the shifted symmetric comparator; threshold reversal is also found in the asymmetric polynomial comparator. The Gent mechanism is not unique across oscillator families.
 
-The four original 1000-dpi scientific PNGs are available in the author's V3 package; binary deposit to this repository is pending. The README showcase uses visualizations derived from the printed numerical results, not replacements for the publication figures.
+## Publication figures and integrity
+
+All four original 1000-dpi scientific PNGs are deposited, with Git blob hashes matching the V3 submission package exactly. The README showcase is not a replacement for these publication figures.
+
+| V3 figure | Original archived file |
+| --- | --- |
+| 2 | [ws10_detuning.png](ws10_detuning.png) |
+| 3 | [ws11_scaling.png](ws11_scaling.png) |
+| 5 | [ws12_comparators.png](ws12_comparators.png) |
+| 9 | [ws13_thickness_continuation.png](ws13_thickness_continuation.png) |
+
+The script, console log and four original figures are covered by [`SHA256SUMS.txt`](SHA256SUMS.txt), with paths relative to this directory. The V3 Word files remain outside the repository. No new calculations were performed during release preparation.

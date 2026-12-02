@@ -1,3 +1,7 @@
-# SHA-256 of original archived source and console output
+# SHA-256 of original archived source, console output and four publication figures (paths relative to ws10_13/)
 e08b3c52f3cd0969cc483465cfaaedc6d840e8944ccd9c71fd93c4a08e6d5d03  ws10_to_ws13_verify.py
 4a89c6791a4054cb51e406dd0172a246cc4a16764a4c0ed66a5dce68f7268095  ws10_to_ws13_summary.txt
+9e0239668410600e5f7ab087e1f3158bb960082f373c84e6aafef6fd17d16152  ws10_detuning.png
+509e08049f7bc3768e355c40006f2efd8684a2520e8f29d2674cab78bf0d4021  ws11_scaling.png
+b24f160c360b0f4945c7e2b6105801fda314717610e1e525f2de88802f5bb7d8  ws12_comparators.png
+8a988ca49b8a50a2ead4228d5b88c6d6ffc6937e6e5a124b9f012ce5d5c8c9ed  ws13_thickness_continuation.png

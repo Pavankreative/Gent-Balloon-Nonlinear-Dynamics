@@ -14,7 +14,7 @@
 
 [Model](#model-and-baseline-parameters) · [Reproduction](#reproduce-the-calculations) · [Evidence index](#evidence-index) · [Limitations](#interpretation-and-limitations) · [Native models](comsol/models/README.md)
 
-> **Archive status:** the frozen baseline and WS-10–13 numerical extension are deposited on `main`. The original four new 1000-dpi publication figures await binary deposit; the source script, full console log and extracted numerical tables are available. Manuscript and supplementary Word documents are intentionally excluded. Archive completeness does not certify every numerical acceptance criterion.
+> **Archive status:** the frozen baseline and WS-10–13 numerical extension are deposited on `main`. All four new 1000-dpi publication figures, the source script, full console log and extracted numerical tables are available. The four figures, script and log match the corresponding archived V3 files by Git blob hash. Manuscript and supplementary Word documents are intentionally excluded. Archive completeness does not certify every numerical acceptance criterion.
 
 ## Latest research | WS-10–13
 
@@ -25,7 +25,7 @@
 | New result | Archived outcome |
 | --- | --- |
 | Simple forcing-zero derivative | C′ₗ = −0.088461187767 (nonzero) |
-| Detuning unfolding | 9 finite-time tangencies; maximum relative discrepancy 6.957%, below 0.980% for abs(ξ) ≥ 2 |
+| Detuning unfolding | 9 finite-time tangencies; maximum relative discrepancy 6.957%, at most 0.980% for abs(ξ) ≥ 2 |
 | Weak-damping scaling | Six local lower-branch tangencies; full-range exponent 0.469003 (fails target), weakest-three 0.484410 (within target) |
 | Mechanism isolation | Shifted symmetric Duffing with cubic coupling has forcing zeros but no reversal; matched asymmetric polynomial has both |
 | Finite-thickness continuation | Five cases, H/A = 0–0.04; cancellation persists and abs(Kₗ) decreases |
@@ -70,7 +70,7 @@ Computational reproducibility materials for a study of frequency-dependent homoc
 
 | Directory | Contents |
 | --- | --- |
-| [`ws10_13/`](ws10_13/) | WS-10–13 source, original execution log, detuning/tangency/Floquet/thickness CSV tables and checksums. Original publication PNG upload pending. |
+| [`ws10_13/`](ws10_13/) | WS-10–13 source, original execution log, detuning/tangency/Floquet/thickness CSV tables and checksums. Four original publication PNGs included. |
 | `baseline/` | Original constant-mass membrane analysis script, archived console output, load/frequency sweep CSV, and direct transport CSV. |
 | `nonlinear_dynamics/` | WS-02–07 script, archived console output, 70-case structural survey, direct splitting results, two trajectory-map NPZ archives, and original Figures 1–4. |
 | `continuum/` | Independent finite-thickness/near-incompressible radial audit script; archived console output and original Figure 5. The script reads the COMSOL exports from `comsol/exports/` or its own directory in standalone mode. |
@@ -113,6 +113,8 @@ To rebuild the original showcase (requires Pillow): `python scripts/build_visual
 
 ## Evidence index
 
+The four original WS-10–13 publication figures are deposited in [`ws10_13/`](ws10_13/README.md). See the [figure cross-reference and checksums](ws10_13/README.md#publication-figures-and-integrity) for the mapping to the V3 manuscript.
+
 | Research result | Primary archived evidence |
 | --- | --- |
 | Constant-mass membrane equation and baseline checks | `baseline/upgrade_all.py`, `baseline/run_output.txt` |
@@ -142,7 +144,7 @@ CSV files retain their original headers. The NPZ trajectory maps can be opened u
 
 ## Citation and release
 
-For reproducibility, cite the repository together with a specific commit SHA or a published release tag. The published `v1.1.0` release preserves the pre-WS-10–13 baseline. Cite the specific newer commit on `main` when using the WS-10–13 extension; a new release should be made after the original publication PNGs are deposited. The earlier `v1.0.0` snapshot predates completion and should not be cited as the complete archive. Cite the associated paper when published. No DOI is claimed.
+For reproducibility, cite the repository together with a specific commit SHA or a published release tag. The published `v1.1.0` release preserves the pre-WS-10–13 baseline. The complete V3 reproducibility snapshot is prepared for release `v1.2.0`; see the [Releases page](https://github.com/Pavankreative/Gent-Balloon-Nonlinear-Dynamics/releases) for its publication status. Until that release is published, cite the corresponding immutable commit SHA. The earlier `v1.0.0` snapshot predates completion and should not be cited as the complete archive. Cite the associated paper when published. No DOI is claimed.
 
 ## Licensing
 
