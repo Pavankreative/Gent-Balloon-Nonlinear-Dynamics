@@ -1,0 +1,136 @@
+WS-02–07 | Jm,P,Vdc,zeta= 30.0 1.2 0.1 0.05 grid 32 cycles 96 numpy 2.3.5
+Bounded numerical sign-change roots only; no exact/global root claim.
+Equilibria [1.271033751130193  1.7547330507475591 2.8542740261217134] turns [1.0870474776333514, 3.2125698301495675]
+Nominal reversals [0.05,8] [0.34660729898348747]
+Loop L D 0.26115141924694779 turn error 6.2172489379008766e-15 energy drift 7.8659301294692341e-14 roots [2.693532170810576] refined [2.6935321708112916]
+ zero 2.6935321708112916 residual 5.228469685604779e-18 root shift 7.1542771706845087e-13
+ K terms (Fxx,f1x,explicit) [ 0.04289922487254517 -0.04297052477300378 -0.0022531451598328 ] K -0.0023244450602914121 coarse K -0.0023244150140512617 odd origin defect -1.3462751257284586e-12 BVP residual 1.9968056746313671e-09
+ M2(theta)=K*sin(2theta)-delta*D; predicted VACcrit 2.3701266547855062
+  direct zeta= 4.9999999999999998e-08 predicted= 0.0023701266547855064
+   amplitude 0.0018961013238284051 split range -2.2154926393458396e-08 -3.9232336823680214e-09 predicted range -2.1414416378249719e-08 -4.7007255464450585e-09 sign change False RK8 max short-segment error 2.9220273423113952e-10 Floquet [8.092061361019164   0.12357789180664724]
+   amplitude 0.0028441519857426074 split range -3.4387695801996188e-08 8.3304181885957007e-09 predicted range -3.186047314812763e-08 5.7453312234328514e-09 sign change True RK8 max short-segment error 2.8692773157423801e-10 Floquet [8.092023000522389   0.12357847763147056]
+  direct zeta= 5.0000000000000008e-07 predicted= 0.0074949985721978196
+   amplitude 0.0059959988577582557 split range -2.3711279056870538e-07 -2.2651487519009805e-08 predicted range -2.1414416378249724e-07 -4.7007255464450615e-08 sign change False RK8 max short-segment error 4.9480128327950013e-10 Floquet [8.09177949882255   0.1235820666885914]
+   amplitude 0.0089939982866373835 split range -3.9632341658490944e-07 1.3749052968359265e-07 predicted range -3.1860473148127636e-07 5.7453312234328514e-08 sign change True RK8 max short-segment error 6.046243505863913e-10 Floquet [8.091388449947107  0.1235880392888613]
+  direct zeta= 5.0000000000000004e-06 predicted= 0.023701266547855065
+   amplitude 0.018961013238284054 split range -2.9072062687762745e-06 3.5146765853255602e-07 predicted range -2.1414416378249725e-06 -4.7007255464450581e-07 sign change True RK8 max short-segment error 3.1300961822466888e-10 Floquet [8.088779493957505   0.12362660366093481]
+   amplitude 0.028441519857426076 split range -5.7983107366044173e-06 3.2939291371714141e-06 predicted range -3.1860473148127632e-06 5.7453312234328492e-07 sign change True RK8 max short-segment error 2.0809376444219652e-10 Floquet [8.084124897120521  0.1236977841543001]
+  direct zeta= 0.00050000000000000001 predicted= 0.23701266547855063
+   amplitude 0.18961013238284052 split range -4.3501704473536407e-05 1.6469710972244478e-05 predicted range -0.00021414416378249721 -4.7007255464450584e-05 sign change True RK8 max short-segment error 7.5748837757849685e-11 Floquet [5.46247413553014   0.1828538329564462]
+   amplitude 0.28441519857426073 UNVERIFIED: continued saddle BVP failed or left branch
+  direct zeta= 0.050000000000000003 predicted= 2.3701266547855062
+   amplitude 1.896101323828405 UNVERIFIED: continued saddle BVP failed or left branch
+   amplitude 2.8441519857426072 UNVERIFIED: continued saddle BVP failed or left branch
+Loop R D 1.5722168864958908 turn error 1.6875389974302379e-14 energy drift 1.6889822873622506e-12 roots [] refined []
+WS-04/05: independent bracketed roots on sampled parameter slices, not pseudo-arclength continuation or universal proof. Neo-Hookean P>0 lacks a confining high-stretch well: x^8*dP/dx=14-2*x^6-2*Vdc^2*x^8 has exactly one positive zero.
+ J,P,V 10 1.2 0.025000000000000001 no figure-eight cross,L-zero,R-zero [[], [], []]
+ J,P,V 10 1.2 0.050000000000000003 no figure-eight cross,L-zero,R-zero [[], [], []]
+ J,P,V 10 1.2 0.10000000000000001 no figure-eight cross,L-zero,R-zero [[], [], []]
+ J,P,V 10 1.2 0.14999999999999999 no figure-eight cross,L-zero,R-zero [[], [], []]
+ J,P,V 10 1.2 0.20000000000000001 no figure-eight cross,L-zero,R-zero [[], [], []]
+ J,P,V 30 1.1681755496443331 0.025000000000000001 figure-eight cross,L-zero,R-zero [[6.157792014444448], [2.5093535858887184], []]
+ J,P,V 30 1.1954237687727278 0.025000000000000001 figure-eight cross,L-zero,R-zero [[], [2.583592064613148], []]
+ J,P,V 30 1.2 0.025000000000000001 figure-eight cross,L-zero,R-zero [[], [2.5944667244997595], []]
+ J,P,V 30 1.2226719879011227 0.025000000000000001 figure-eight cross,L-zero,R-zero [[], [2.6430097391082024], []]
+ J,P,V 30 1.2499202070295174 0.025000000000000001 figure-eight cross,L-zero,R-zero [[0.6574249431922167], [2.6915429176572214], []]
+ J,P,V 30 1.2771684261579122 0.025000000000000001 figure-eight cross,L-zero,R-zero [[0.9838589917881507], [2.7309667138861715], []]
+ J,P,V 30 1.1597923467461253 0.050000000000000003 figure-eight cross,L-zero,R-zero [[6.277048549063571], [2.5130845926837195], []]
+ J,P,V 30 1.187700206187269 0.050000000000000003 figure-eight cross,L-zero,R-zero [[], [2.5884400124316187], []]
+ J,P,V 30 1.2 0.050000000000000003 figure-eight cross,L-zero,R-zero [[], [2.6165263823652944], []]
+ J,P,V 30 1.2156080656284129 0.050000000000000003 figure-eight cross,L-zero,R-zero [[], [2.6486090752816853], []]
+ J,P,V 30 1.2435159250695567 0.050000000000000003 figure-eight cross,L-zero,R-zero [[0.6610142303794116], [2.697674981346326], []]
+ J,P,V 30 1.2714237845107004 0.050000000000000003 figure-eight cross,L-zero,R-zero [[0.9898434279391255], [2.7374667040024447], []]
+ J,P,V 30 1.1260455202871182 0.10000000000000001 figure-eight cross,L-zero,R-zero [[6.77521079254461], [2.5283084263998257], []]
+ J,P,V 30 1.1566511744448844 0.10000000000000001 figure-eight cross,L-zero,R-zero [[], [2.607954943860144], []]
+ J,P,V 30 1.187256828602651 0.10000000000000001 figure-eight cross,L-zero,R-zero [[], [2.6709797107754745], []]
+ J,P,V 30 1.2 0.10000000000000001 figure-eight cross,L-zero,R-zero [[0.3466072989834892], [2.6935321708103914], []]
+ J,P,V 30 1.2178624827604172 0.10000000000000001 figure-eight cross,L-zero,R-zero [[0.6753788245328374], [2.7220620663172355], []]
+ J,P,V 30 1.2484681369181838 0.10000000000000001 figure-eight cross,L-zero,R-zero [[1.0134737062237855], [2.763237157341905], []]
+ J,P,V 30 1.0690545519499426 0.14999999999999999 figure-eight cross,L-zero,R-zero [[7.67831642533701], [2.5547949576007456], []]
+ J,P,V 30 1.1043620844984268 0.14999999999999999 figure-eight cross,L-zero,R-zero [[], [2.640917258525469], []]
+ J,P,V 30 1.1396696170469107 0.14999999999999999 figure-eight cross,L-zero,R-zero [[], [2.7081590395948343], []]
+ J,P,V 30 1.1749771495953947 0.14999999999999999 figure-eight cross,L-zero,R-zero [[0.6993494757822327], [2.7622017211018632], []]
+ J,P,V 30 1.2 0.14999999999999999 figure-eight cross,L-zero,R-zero [[0.9660229978439233], [2.793901495154886], []]
+ J,P,V 30 1.2102846821438789 0.14999999999999999 figure-eight cross,L-zero,R-zero [[1.0518570238949247], [2.805381675193457], []]
+ J,P,V 30 0.98775381766391557 0.20000000000000001 figure-eight cross,L-zero,R-zero [[], [2.5943351827877903], []]
+ J,P,V 30 1.0300579751549626 0.20000000000000001 figure-eight cross,L-zero,R-zero [[], [2.687977054860692], []]
+ J,P,V 30 1.0723621326460098 0.20000000000000001 figure-eight cross,L-zero,R-zero [[], [2.759968462344269], []]
+ J,P,V 30 1.1146662901370568 0.20000000000000001 figure-eight cross,L-zero,R-zero [[0.7329258711940703], [2.817342394975041], []]
+ J,P,V 30 1.1569704476281037 0.20000000000000001 figure-eight cross,L-zero,R-zero [[1.103731009507801], [2.862742369472599], []]
+ J,P,V 30 1.2 0.20000000000000001 no figure-eight cross,L-zero,R-zero [[], [], []]
+ J,P,V 100 0.7531108047129571 0.025000000000000001 figure-eight cross,L-zero,R-zero [[], [2.3841910765980168], []]
+ J,P,V 100 0.8639546731236718 0.025000000000000001 figure-eight cross,L-zero,R-zero [[], [2.600213383355424], []]
+ J,P,V 100 0.9747985415343865 0.025000000000000001 figure-eight cross,L-zero,R-zero [[], [2.755552237309905], []]
+ J,P,V 100 1.0856424099451012 0.025000000000000001 figure-eight cross,L-zero,R-zero [[0.7003385551063575], [2.8815191081916716], []]
+ J,P,V 100 1.1964862783558159 0.025000000000000001 figure-eight cross,L-zero,R-zero [[1.1910967561446906], [2.980160115313683], []]
+ J,P,V 100 1.2 0.025000000000000001 figure-eight cross,L-zero,R-zero [[1.2059209493956886], [2.9827620036661338], []]
+ J,P,V 100 0.73852266081213824 0.050000000000000003 figure-eight cross,L-zero,R-zero [[], [2.3906391531709894], []]
+ J,P,V 100 0.8514446298797177 0.050000000000000003 figure-eight cross,L-zero,R-zero [[], [2.6048563136017773], []]
+ J,P,V 100 0.96436659894729715 0.050000000000000003 figure-eight cross,L-zero,R-zero [[], [2.7598607621994575], []]
+ J,P,V 100 1.0772885680148767 0.050000000000000003 figure-eight cross,L-zero,R-zero [[0.7088273824854859], [2.8862504064246606], []]
+ J,P,V 100 1.1902105370824563 0.050000000000000003 figure-eight cross,L-zero,R-zero [[1.1989266754711807], [2.98550055654173], []]
+ J,P,V 100 1.2 0.050000000000000003 figure-eight cross,L-zero,R-zero [[1.239242520412256], [2.9925679676032906], []]
+ J,P,V 100 0.67916094315441489 0.10000000000000001 figure-eight cross,L-zero,R-zero [[], [2.419667718853799], []]
+ J,P,V 100 0.8006272193869135 0.10000000000000001 figure-eight cross,L-zero,R-zero [[], [2.6247357908455986], []]
+ J,P,V 100 0.92209349561941201 0.10000000000000001 figure-eight cross,L-zero,R-zero [[], [2.7774558097737643], []]
+ J,P,V 100 1.0435597718519105 0.10000000000000001 figure-eight cross,L-zero,R-zero [[0.7418034039608273], [2.9051325004347803], []]
+ J,P,V 100 1.1650260480844092 0.10000000000000001 figure-eight cross,L-zero,R-zero [[1.2295469265067773], [3.0066919151709643], []]
+ J,P,V 100 1.2 0.10000000000000001 figure-eight cross,L-zero,R-zero [[1.3547206244478704], [3.0294371690442063], []]
+ J,P,V 100 0.57678927260454116 0.14999999999999999 figure-eight cross,L-zero,R-zero [[], [2.4799265892489606], []]
+ J,P,V 100 0.71328595460354205 0.14999999999999999 figure-eight cross,L-zero,R-zero [[], [2.6630353018085895], []]
+ J,P,V 100 0.84978263660254294 0.14999999999999999 figure-eight cross,L-zero,R-zero [[], [2.808366062723118], []]
+ J,P,V 100 0.98627931860154383 0.14999999999999999 figure-eight cross,L-zero,R-zero [[0.7934260588198362], [2.9365757505411674], []]
+ J,P,V 100 1.1227760006005449 0.14999999999999999 figure-eight cross,L-zero,R-zero [[1.2780839132877908], [3.0414459001156118], []]
+ J,P,V 100 1.2 0.14999999999999999 no figure-eight cross,L-zero,R-zero [[], [], []]
+ J,P,V 100 0.42690971788518323 0.20000000000000001 figure-eight cross,L-zero,R-zero [[], [2.5887313922933846], []]
+ J,P,V 100 0.58595962928877543 0.20000000000000001 figure-eight cross,L-zero,R-zero [[], [2.7287516242883756], []]
+ J,P,V 100 0.7450095406923678 0.20000000000000001 figure-eight cross,L-zero,R-zero [[], [2.8558929892096896], []]
+ J,P,V 100 0.90405945209595995 0.20000000000000001 figure-eight cross,L-zero,R-zero [[0.8595900721966127], [2.9809566170599506], []]
+ J,P,V 100 1.0631093634995523 0.20000000000000001 figure-eight cross,L-zero,R-zero [[1.3410463911239203], [3.089051751147617], []]
+ J,P,V 100 1.2 0.20000000000000001 no figure-eight cross,L-zero,R-zero [[], [], []]
+ J,P,V inf 1.2 0.025000000000000001 no figure-eight cross,L-zero,R-zero [[], [], []]
+ J,P,V inf 1.2 0.050000000000000003 no figure-eight cross,L-zero,R-zero [[], [], []]
+ J,P,V inf 1.2 0.10000000000000001 no figure-eight cross,L-zero,R-zero [[], [], []]
+ J,P,V inf 1.2 0.14999999999999999 no figure-eight cross,L-zero,R-zero [[], [], []]
+ J,P,V inf 1.2 0.20000000000000001 no figure-eight cross,L-zero,R-zero [[], [], []]
+WS-06: leading-order area integrals, not exact full-map lobe areas.
+Omega 0.29999999999999999 intermediate VAC 0.01469518489347253
+ loop L positive/negative area integrals 0.00020105469875105557 0.2736781814256708
+ loop R positive/negative area integrals nan nan
+ reference centre 1.271033751130193 closure 7.8432397125789621e-13
+ reference centre 2.8542740261217134 closure 1.1192201847480602e-12
+ map failed launches 0 horizons [12, 48, 96]
+ side L first arrivals <=12, <=horizon 30 30 total 1024
+ horizon 12 labels unresolved,L,R 1024 0 0
+ horizon 48 labels unresolved,L,R 0 997 27
+ horizon 96 labels unresolved,L,R 0 997 27
+ label uncertainty (step,valid,diff,fraction) [(1, 2016, 24, 0.011904761904761904), (2, 1984, 44, 0.02217741935483871), (4, 1920, 63, 0.0328125), (8, 1792, 75, 0.04185267857142857)]
+ side R first arrivals <=12, <=horizon 34 34 total 1024
+ horizon 12 labels unresolved,L,R 1024 0 0
+ horizon 48 labels unresolved,L,R 0 1 1023
+ horizon 96 labels unresolved,L,R 0 1 1023
+ label uncertainty (step,valid,diff,fraction) [(1, 2016, 4, 0.001984126984126984), (2, 1984, 3, 0.0015120967741935483), (4, 1920, 3, 0.0015625), (8, 1792, 3, 0.0016741071428571428)]
+ map failed launches 0 horizons [12, 48, 96]
+ map failed launches 0 horizons [12, 48, 96]
+ tolerance check grid 16 event mismatch 0 max event delta 8.8669934728002886e-09 label mismatch 0
+Omega 1 intermediate VAC 0.010763576723173195
+ loop L positive/negative area integrals nan nan
+ loop R positive/negative area integrals 0.050740349368729731 0.54466685141526061
+ reference centre 1.271033751130193 closure 4.2934111856592222e-09
+ reference centre 2.8542740261217134 closure 1.3739110638286682e-08
+ map failed launches 0 horizons [12, 48, 96]
+ side L first arrivals <=12, <=horizon 0 0 total 1024
+ horizon 12 labels unresolved,L,R 1024 0 0
+ horizon 48 labels unresolved,L,R 1024 0 0
+ horizon 96 labels unresolved,L,R 0 1024 0
+ label uncertainty (step,valid,diff,fraction) [(1, 2016, 0, 0.0), (2, 1984, 0, 0.0), (4, 1920, 0, 0.0), (8, 1792, 0, 0.0)]
+ side R first arrivals <=12, <=horizon 94 94 total 1024
+ horizon 12 labels unresolved,L,R 1024 0 0
+ horizon 48 labels unresolved,L,R 1024 0 0
+ horizon 96 labels unresolved,L,R 0 90 934
+ label uncertainty (step,valid,diff,fraction) [(1, 2016, 99, 0.049107142857142856), (2, 1984, 126, 0.06350806451612903), (4, 1920, 168, 0.0875), (8, 1792, 225, 0.12555803571428573)]
+ map failed launches 0 horizons [12, 48, 96]
+ map failed launches 0 horizons [12, 48, 96]
+ tolerance check grid 16 event mismatch 0 max event delta 4.6904893524768454e-07 label mismatch 0
+WS-07: finite-horizon diagnostics only. Grid-step fractions use different normalized phase and energy coordinate distances; not a fitted uncertainty exponent. No asymptotic fractality proof. Canonical oscillator comparison not performed.
+AUDIT END: no manuscript generated.

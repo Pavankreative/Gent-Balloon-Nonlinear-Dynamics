@@ -14,7 +14,7 @@
 
 [Model](#model-and-baseline-parameters) · [Reproduction](#reproduce-the-calculations) · [Evidence index](#evidence-index) · [Limitations](#interpretation-and-limitations) · [Native models](comsol/models/README.md)
 
-> Archive status: all seven principal native COMSOL models, twelve numerical TXT exports, and the three principal Python scripts are available on `main`. The two archived trajectory-map NPZ files and four showcase assets are available. Other archived datasets, console logs, scientific figures and checksums remain pending. Both Word documents are intentionally excluded.
+> Archive status: all seven principal native COMSOL models, twelve numerical TXT exports, three principal Python scripts, four original CSV datasets, three computational logs, two trajectory-map NPZ files and four showcase assets are available on `main`. The seven recovered CSV/log files match their original archive Git blob hashes exactly. Five original scientific PNG figures have been recovered separately and await binary deposit. Both Word documents are intentionally excluded.
 
 ## Research at a glance
 
@@ -46,11 +46,11 @@ Computational reproducibility materials for a study of frequency-dependent homoc
 | Directory | Contents |
 | --- | --- |
 | `baseline/` | Original constant-mass membrane analysis script, archived console output, load/frequency sweep CSV, and direct transport CSV. |
-| `nonlinear_dynamics/` | WS-02–07 script, archived console output, 70-case structural survey, direct splitting results, two trajectory-map NPZ archives, and Figures 1–4. |
-| `continuum/` | Independent finite-thickness/near-incompressible radial audit script; archived console output and Figure 5 pending. The script reads the COMSOL exports from `comsol/exports/` or its own directory in standalone mode. |
+| `nonlinear_dynamics/` | WS-02–07 script, archived console output, 70-case structural survey, direct splitting results, two trajectory-map NPZ archives, and Figures 1–4 (PNG deposit pending). |
+| `continuum/` | Independent finite-thickness/near-incompressible radial audit script; archived console output; Figure 5 pending binary deposit. The script reads the COMSOL exports from `comsol/exports/` or its own directory in standalone mode. |
 | [`comsol/exports/`](comsol/exports/) | Numerical TXT exports from the equilibrium, eigenfrequency and transient studies. |
 | [`comsol/models/`](comsol/models/) | All seven principal native COMSOL `.mph` files. |
-| `SHA256SUMS.txt` | SHA-256 checksums for the packaged research files and documentation, excluding the checksum file itself. |
+| [`SHA256SUMS_recovered.txt`](SHA256SUMS_recovered.txt) | SHA-256 checksums for the seven recovered CSV/log files and expected checksums of the five original figures (pending upload). Not a complete repository checksum manifest. |
 
 ## Model and baseline parameters
 

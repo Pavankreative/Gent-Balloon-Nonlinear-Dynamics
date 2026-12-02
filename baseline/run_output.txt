@@ -1,0 +1,74 @@
+Gent sphere | Jm=30 P=1.2 DC=0.1 zeta=0.05 | lock=(0.4183398713,4.0617930823)
+U'+F: symbolic 0; complex-step max 1.137e-13 (4000 stretches); energy quadrature max 2.487e-14
+  central differences h=1e-2 ... 1e-8: 1.18e-01 1.18e-03 1.18e-05 1.19e-07 2.69e-08 2.74e-07 1.94e-06
+  centre L 1.271033751130  |F|=2.2e-16  F'=-1.576930554  eig=(-0.025+1.25551j,-0.025-1.25551j)  |Newton-Brent|=2.2e-16
+  saddle s 1.754733050748  |F|=0.0e+00  F'=0.803425971  eig=(0.8716889+0j,-0.9216889+0j)  |Newton-Brent|=0.0e+00
+  centre R 2.854274026122  |F|=1.8e-15  F'=-3.281199524  eig=(-0.025+1.811236j,-0.025-1.811236j)  |Newton-Brent|=4.4e-16
+  U_s=-0.480993680141; barrier heights L,R = 0.0431212176, 0.3574754774
+  L turn=1.087047477633  |RK-turn|=1.3e-15  D_quad=0.261151419247  D_RK8=0.261151419247  rel=2.9e-14  max|H-Hs|=3.4e-14
+    Omega=1: C1=1.9435218501 C2=0.2005145787 Vcrit=0.0167962750 Vretained=0.0167956446  harmonic ratio=0.00866442  phase check=1.2e-12
+    M1(theta) = -0.0130575710 +0.7774087400 VAC sin(theta)
+    min-grid Vcrit=0.011414369 at 0.55; min-grid |C1|=0.000565715; max |C_RK-C_energy|=4.53e-11; bracketed C1 zeros=2.69353217
+  R turn=3.212569830150  |RK-turn|=1.3e-15  D_quad=1.572216886496  D_RK8=1.572216886496  rel=1.8e-14  max|H-Hs|=2.3e-13
+    Omega=1: C1=-28.4919532914 C2=-26.8000366051 Vcrit=0.0068976356 Vretained=0.0068940166  harmonic ratio=0.0324402  phase check=4.9e-13
+    M1(theta) = -0.0786108443 -11.3967813166 VAC sin(theta)
+    min-grid Vcrit=0.006613453 at 1.35; min-grid |C1|=13.1336; max |C_RK-C_energy|=6.36e-11; bracketed C1 zeros=none
+First-order Melnikov M(theta)=-zeta*D + 4*DC*VAC*C1*sin(theta), theta = drive phase lag at turn.
+Vretained adds VAC^2*C2*sin(2 theta) on the DC orbit. At DC=0 the leading balance is zeta=O(VAC^2).
+The constant quadratic term integrates to [lambda^4/4] at the two saddle endpoints, hence zero.
+ Omega       C_L        C_R     Vcrit_L     Vcrit_R   |   Omega       C_L        C_R     Vcrit_L     Vcrit_R
+ 0.30      2.262    -13.134   0.0144315   0.0149637   |    1.70    0.46353    -28.699   0.0704239  0.00684788
+ 0.35     2.4848    -15.002   0.0131374   0.0131004   |    1.75    0.40741    -28.433   0.0801262  0.00691198
+ 0.40     2.6536    -16.746   0.0123017   0.0117359   |    1.80     0.3567    -28.144   0.0915166  0.00698295
+ 0.45       2.77    -18.362   0.0117849   0.0107027   |    1.85    0.31103    -27.834    0.104954  0.00706066
+ 0.50     2.8372     -19.85   0.0115056  0.00990042   |    1.90    0.27002    -27.506    0.120894  0.00714497
+ 0.55     2.8599    -21.211   0.0114144  0.00926538   |    1.95     0.2333     -27.16    0.139923   0.0072358
+ 0.60     2.8433    -22.447   0.0114808  0.00875513   |    2.00    0.20051      -26.8    0.162801  0.00733309
+ 0.65     2.7932    -23.563   0.0116868  0.00834039   |    2.05    0.17133    -26.426    0.190538  0.00743681
+ 0.70     2.7154    -24.565    0.012022  0.00800036   |    2.10    0.14541    -26.041    0.224493  0.00754693
+ 0.75     2.6152    -25.457   0.0124823   0.0077199   |    2.15    0.12247    -25.645    0.266541  0.00766346
+ 0.80      2.498    -26.247   0.0130679  0.00748772   |    2.20    0.10223     -25.24     0.31933  0.00778641
+ 0.85     2.3684    -26.939    0.013783  0.00729529   |    2.25   0.084411    -24.827    0.386726  0.00791583
+ 0.90     2.2305     -27.54   0.0146351  0.00713603   |    2.30   0.068785    -24.408    0.474579  0.00805176
+ 0.95     2.0879    -28.056   0.0156349  0.00700482   |    2.35   0.055125    -23.983    0.592178  0.00819428
+ 1.00     1.9435    -28.492   0.0167963  0.00689764   |    2.40   0.043227    -23.555    0.755182  0.00834345
+ 1.05     1.7999    -28.853   0.0181367  0.00681124   |    2.45   0.032902    -23.123    0.992156  0.00849937
+ 1.10      1.659    -29.145   0.0196773  0.00674305   |    2.50   0.023981    -22.688     1.36126  0.00866215
+ 1.15     1.5223    -29.372   0.0214435  0.00669096   |    2.55   0.016307    -22.252     2.00178  0.00883189
+ 1.20     1.3911    -29.538   0.0234657  0.00665325   |    2.60  0.0097414    -21.815     3.35105  0.00900874
+ 1.25     1.2663    -29.649   0.0257798  0.00662851   |    2.65  0.0041553    -21.378     7.85599  0.00919283
+ 1.30     1.1483    -29.707   0.0284287  0.00661557   |    2.70 -0.00056571    -20.942     57.7038   0.0093843
+ 1.35     1.0375    -29.716    0.031463  0.00661345   |    2.75  -0.004525    -20.507     7.21419  0.00958332
+ 1.40     0.9342    -29.681   0.0349431  0.00662135   |    2.80 -0.0078152    -20.074     4.17695  0.00979005
+ 1.45    0.83829    -29.604    0.038941  0.00663859   |    2.85   -0.01052    -19.643     3.10312   0.0100047
+ 1.50    0.74969    -29.488    0.043543  0.00666459   |    2.90  -0.012713    -19.216     2.56781   0.0102274
+ 1.55    0.66821    -29.337   0.0488527  0.00669889   |    2.95  -0.014461    -18.791     2.25744   0.0104584
+ 1.60    0.59358    -29.154   0.0549955  0.00674108   |    3.00  -0.015822     -18.37     2.06315    0.010698
+ 1.65    0.52547     -28.94   0.0621237  0.00679084
+  Equal first-order thresholds at Omega=0.346607299
+  DC=0.1: open pressure window (1.110742693,1.263770964), at stretches 2.352598307, 1.437701989; P=1.2: upper DC fold=0.179715452 at 1.422600052
+Pressure/voltage grid: each entry is P(Vcrit_L,Vcrit_R) at Omega=1; inf = no linear coupling.
+  DC=0.000  1.20(inf,inf)  1.25(inf,inf)
+  DC=0.025  1.20(0.082324,0.01734)  1.25(0.056292,0.029758)
+  DC=0.050  1.15(0.053004,0.0035729)  1.20(0.039627,0.0096969)  1.25(0.026318,0.015913)
+  DC=0.075  1.15(0.032193,0.0034627)  1.20(0.024748,0.0076015)  1.25(0.015455,0.011771)
+  DC=0.100  1.15(0.022274,0.0038357)  1.20(0.016796,0.0068976)  1.25(0.0093409,0.010074)
+  DC=0.125  1.10(0.020108,0.0018458)  1.15(0.016242,0.0043087)  1.20(0.011539,0.0067648)
+  DC=0.150  1.10(0.015102,0.0028399)  1.15(0.01194,0.0048527)  1.20(0.0075153,0.0069404)
+  DC=0.175  1.05(0.013819,0.0020089)  1.10(0.011584,0.003717)  1.15(0.0084827,0.0054651)  1.20(0.0044423,0.0073299)
+  DC=0.200  1.00(0.012553,0.0015814)  1.05(0.010928,0.0030618)  1.10(0.0086505,0.0045684)  1.15(0.0054101,0.0061515)
+  27 three-root, 27 figure-eight / 99 pairs; fold-band mismatches=0
+Driven RK8: 16 energy fractions x 16 phases per origin; 12 drive periods; trace h=0.90625, phase/(2pi)=0 and 0.375.
+  Launch at each DC centre toward the saddle; h = initial kinetic energy / DC barrier height.
+  Voltages I,II,III = low/4, sqrt(low*high), 3*high for the two local thresholds.
+  Counts confirmed at two tolerances. Exit = first arrival at the opposite DC centre.
+  Omega=1 Vcrit_L=0.016796275 Vcrit_R=0.006897636 lower loop=R
+    I   VAC=0.001724409  DC-saddle(L,R)=(0, 0) opposite-centre(L->R,R->L)=(0, 0)/256 per origin; paired [L only,R only,both]=[0, 0, 0]; unresolved pairs=0; max event shift=0.00e+00 cycles
+    II  VAC=0.010763577  DC-saddle(L,R)=(0, 20) opposite-centre(L->R,R->L)=(0, 20)/256 per origin; paired [L only,R only,both]=[0, 20, 0]; unresolved pairs=0; max event shift=5.14e-07 cycles
+    III VAC=0.050388825  DC-saddle(L,R)=(250, 163) opposite-centre(L->R,R->L)=(249, 162)/256 per origin; paired [L only,R only,both]=[90, 3, 159]; unresolved pairs=0; max event shift=5.51e-06 cycles
+  Omega=0.3 Vcrit_L=0.014431500 Vcrit_R=0.014963688 lower loop=L
+    I   VAC=0.003607875  DC-saddle(L,R)=(0, 0) opposite-centre(L->R,R->L)=(0, 0)/256 per origin; paired [L only,R only,both]=[0, 0, 0]; unresolved pairs=0; max event shift=0.00e+00 cycles
+    II  VAC=0.014695185  DC-saddle(L,R)=(8, 10) opposite-centre(L->R,R->L)=(8, 10)/256 per origin; paired [L only,R only,both]=[8, 10, 0]; unresolved pairs=0; max event shift=3.59e-09 cycles
+    III VAC=0.044891063  DC-saddle(L,R)=(71, 41) opposite-centre(L->R,R->L)=(71, 41)/256 per origin; paired [L only,R only,both]=[53, 23, 18]; unresolved pairs=0; max event shift=1.40e-06 cycles
+  Maps measure finite-time transport on the sampled launch sections. Asymptotic basin fractality is untested.
+Saved fig1.png through fig6.png, sweeps.csv and transport.csv in /tmp/claude-0/-home-claude/4e199e32-7b52-5fad-8a91-d54630122bdf/scratchpad/run/physical_results
