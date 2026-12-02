@@ -1,0 +1,6 @@
+% Model:              GentBalloon_Transient_Mesh384.mph
+% Version:            COMSOL 6.4.0.429
+% Date:               Dec 1 2026, 17:05
+% Table:              Table 20 - Global Evaluation 1
+% intRef(lambdaLocal)/intRef(1) (1) A*intRef(lambdaLocal)/intRef(1) (mm) pPhys (Pa)               PhiDC (V)
+2.9472106873573756                  2.9472106873573756                   24000                    336.06681885794967
