@@ -1,4 +1,4 @@
-# SHA-256 of original archive files; final five PNGs are expected values pending deposit.
+# Archived SHA-256 values for seven CSV/log files and five original PNG figures. All 12 paths are deposited. This is not a complete repository checksum manifest.
 4b07ea50981abaf2e3a39105dd167462b11cf4821809f3533162c294475998fe  baseline/sweeps.csv
 88fcf21e918a301d2619ba06cd6410f0936df5b7be20e2fa7f2000fe04bfd6fd  baseline/transport.csv
 a7c67bc4e3123a31e94b12527b3802934a99dac41abbd09108195e9356bea124  baseline/run_output.txt
