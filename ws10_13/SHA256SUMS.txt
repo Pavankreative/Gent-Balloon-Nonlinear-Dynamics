@@ -1,0 +1,3 @@
+# SHA-256 of original archived source and console output
+e08b3c52f3cd0969cc483465cfaaedc6d840e8944ccd9c71fd93c4a08e6d5d03  ws10_to_ws13_verify.py
+4a89c6791a4054cb51e406dd0172a246cc4a16764a4c0ed66a5dce68f7268095  ws10_to_ws13_summary.txt
