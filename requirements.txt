@@ -4,3 +4,4 @@ numpy
 scipy>=1.12
 sympy
 matplotlib
+Pillow

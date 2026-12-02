@@ -4,9 +4,9 @@
 
 ![Python](https://img.shields.io/badge/Python-Scientific%20Computing-3776ab?style=flat-square) ![COMSOL](https://img.shields.io/badge/COMSOL-6.4-0e7490?style=flat-square) ![Gent](https://img.shields.io/badge/Gent-Electromechanics-475569?style=flat-square)
 
-<img src="assets/balloon-hero.svg" alt="Spherical dielectric shell and radial electric field, cinematic conceptual rendering" width="100%">
+![Hero](assets/hero_3d_balloon.png)
 
-*Illustrative 3D-style rendering; not a COMSOL field solution.*
+*Reference shell and DC energy landscape; field arrows enlarged, not a COMSOL field solution.*
 
 </div>
 
@@ -14,7 +14,7 @@
 
 [Model](#model-and-baseline-parameters) · [Reproduction](#reproduce-the-calculations) · [Evidence index](#evidence-index) · [Limitations](#interpretation-and-limitations) · [Native models](comsol/models/README.md)
 
-> Archive status: all seven principal native COMSOL models, twelve numerical TXT exports, and the three principal Python scripts are available on `main`. Archived Python datasets, console logs, figures, visualization assets and checksums remain pending. Both Word documents are intentionally excluded.
+> Archive status: all seven principal native COMSOL models, twelve numerical TXT exports, and the three principal Python scripts are available on `main`. The two archived trajectory-map NPZ files and four showcase assets are available. Other archived datasets, console logs, scientific figures and checksums remain pending. Both Word documents are intentionally excluded.
 
 ## Research at a glance
 
@@ -27,9 +27,17 @@
 
 ## Motion gallery
 
-<img src="assets/radial-breathing.svg" alt="Conceptual animation of radial breathing" width="100%">
+![Breathing](assets/breathing_3d_anim.gif)
 
-*Conceptual radial breathing, exaggerated for visibility; not a computed trajectory.*
+*Conservative above-saddle interwell orbit (AC and damping off), synchronized shell and phase-space marker. Homoclinic curves are references.*
+
+![Separatrix](assets/separatrix_3d_manifold.png)
+
+*Phase-lifted conservative separatrix; first-order threshold curves, not computed perturbed manifolds.*
+
+![Transport](assets/transport_basin_anim.gif)
+
+*Original 4,096-launch capture labels at 12, 48 and 96 cycles; no interpolated classifications. Continuum residual refers only to four static/modal quantities.*
 
 Computational reproducibility materials for a study of frequency-dependent homoclinic splitting, transport and finite-thickness continuum effects in a voltage-driven Gent dielectric-elastomer balloon. The associated manuscript is prepared for *Communications in Nonlinear Science and Numerical Simulation* (CNSNS). Manuscript and supplementary Word documents are intentionally excluded. This repository is a research-data package, not evidence of journal acceptance.
 
@@ -72,6 +80,8 @@ Copy-Item comsol/exports/*.txt rerun/continuum/
 ```
 
 The baseline command uses the script defaults; the archived baseline invocation is not independently recorded. The WS-02–07 command uses the parameters explicitly recorded in its console log. The continuum script writes its outputs next to itself, so it is run from a separate copy to avoid overwriting the archive. On Linux/macOS use `.venv/bin/python` and `cp -r continuum rerun/continuum` followed by `cp comsol/exports/*.txt rerun/continuum/` instead. These are reproduction instructions, not newly executed verification runs; the full trajectory and BVP calculations can be computationally demanding. Use fresh output directories for subsequent reruns.
+
+To rebuild the showcase (requires Pillow): `python scripts/build_visuals.py`. No archived capture labels are recomputed.
 
 ## Evidence index
 
