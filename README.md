@@ -14,7 +14,7 @@
 
 [Model](#model-and-baseline-parameters) · [Reproduction](#reproduce-the-calculations) · [Evidence index](#evidence-index) · [Limitations](#interpretation-and-limitations) · [Native models](comsol/models/README.md)
 
-> **Archive status:** the frozen baseline and WS-10–13 numerical extension are deposited on `main`. All four new 1000-dpi publication figures, the source script, full console log and extracted numerical tables are available. The four figures, script and log match the corresponding archived V3 files by Git blob hash. Manuscript and supplementary Word documents are intentionally excluded. Archive completeness does not certify every numerical acceptance criterion.
+> **Archive status:** the complete V3 research archive, including the frozen baseline and WS-10–13 numerical extension, is available in [published release v1.2.0](https://github.com/Pavankreative/Gent-Balloon-Nonlinear-Dynamics/releases/tag/v1.2.0) (2 December 2026; commit `99db45bfe2ac30a90c48fb21f76375d3b810681a`). All four new 1000-dpi publication figures, the source script, full console log and extracted numerical tables are available. The four figures, script and log match the corresponding archived V3 files by Git blob hash. Manuscript and supplementary Word documents are intentionally excluded. Archive completeness does not certify every numerical acceptance criterion.
 
 ## Latest research | WS-10–13
 
