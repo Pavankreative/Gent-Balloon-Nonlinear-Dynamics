@@ -144,7 +144,11 @@ CSV files retain their original headers. The NPZ trajectory maps can be opened u
 
 ## Citation and release
 
-For reproducibility, cite the repository together with a specific commit SHA or a published release tag. The published `v1.1.0` release preserves the pre-WS-10–13 baseline. The complete V3 reproducibility snapshot is prepared for release `v1.2.0`; see the [Releases page](https://github.com/Pavankreative/Gent-Balloon-Nonlinear-Dynamics/releases) for its publication status. Until that release is published, cite the corresponding immutable commit SHA. The earlier `v1.0.0` snapshot predates completion and should not be cited as the complete archive. Cite the associated paper when published. No DOI is claimed.
+The complete research reproducibility archive corresponding to the V3 manuscript is publicly available as [release v1.2.0](https://github.com/Pavankreative/Gent-Balloon-Nonlinear-Dynamics/releases/tag/v1.2.0), published on 2 December 2026.
+
+The release corresponds to commit `99db45bfe2ac30a90c48fb21f76375d3b810681a` and includes the original archive and the extended detuning, manifold-tangency, comparator and finite-thickness investigations.
+
+For reproducibility, cite release v1.2.0 or its associated commit. Earlier releases are retained for version history; v1.1.0 preserves the pre-extension archive. No DOI or journal acceptance is claimed.
 
 ## Licensing
 
